@@ -855,6 +855,18 @@ section,
   align-items: flex-end;
 }
 
+/* The banner has text in it, so phones show all of it instead of cropping. */
+@media (max-width: 580px) {
+  .hero .banner-slide {
+    background-color: #005160;
+  }
+
+  .hero .banner-slide img {
+    object-fit: contain;
+    object-position: top;
+  }
+}
+
 .hero .container {
   background: color-mix(in srgb, #FFFFFF, transparent 10%);
   position: relative;
