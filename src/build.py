@@ -59,6 +59,9 @@ PAGES = {
     "/hi/": ("hindi", "हिंदी",
           "चरखी दादरी में दांतों का अस्पताल | ECHS | K.L. Dental",
           "चरखी दादरी में ECHS पैनल और NABH मान्यता प्राप्त डेंटल क्लिनिक। डॉ. सौरभ सिंघल। अपॉइंटमेंट के लिए 87089 17519 पर कॉल करें।"),
+    "/tooth-care/": ("tooth-care", "Tooth Care Guide",
+          "Tooth Pain Relief & Teeth Care Tips | K.L. Dental",
+          "What to do when a tooth hurts, when to go to hospital, and daily habits that keep teeth and gums healthy. From K.L. Dental, Charkhi Dadri."),
     "/echs-dental-treatment/": ("echs", "ECHS Dental Treatment",
           "ECHS Dental Clinic in Charkhi Dadri, Haryana | K.L. Dental",
           "K.L. Dental is on the ECHS panel: dental treatment for ex-servicemen and their dependants in Charkhi Dadri."),
@@ -153,6 +156,7 @@ def render(url, body, title, description, name, schema):
         page = page.replace("{{%s}}" % key, value)
     page = page.replace("{{cta}}", (SRC / "pages" / "_cta.html").read_text())
     page = page.replace("{{tiles}}", (SRC / "pages" / "_tiles.html").read_text())
+    page = page.replace("{{hospital}}", (SRC / "pages" / "_hospital.html").read_text())
     page = page.replace("{{form}}", (SRC / "pages" / "_form.html").read_text())
     for key, value in {"phone": PHONE, "phone_text": PHONE_TEXT, "whatsapp": WHATSAPP,
                        "map": MAP_LINK, "email": EMAIL}.items():

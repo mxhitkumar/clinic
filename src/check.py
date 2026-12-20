@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Run after build.py: fails on broken links/images, bad SEO tags or invalid structured data."""
+"""Builds the site, then fails on broken links/images, bad SEO tags or invalid structured data."""
 import json
 import re
 from pathlib import Path
+
+import build
+
+build.main()  # never check stale pages
 
 ROOT = Path(__file__).parent.parent
 pages = [p for p in ROOT.rglob("*.html") if "src" not in p.parts]
