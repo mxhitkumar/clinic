@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{canonical}}{{alternates}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="K.L. Dental">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://kldental.in/assets/img/brand/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e2a5e">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/brand/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{{schema}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span>Mon–Sat 9:30 AM – 7:00 PM · Sunday by appointment</span><a href="tel:{{phone}}">{{phone_text}}</a></div></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/">{{img !brand/logo.png|K.L. Dental home}}</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main"><ul>{{nav}}</ul></nav>
+    <div class="badges">
+      <a href="/echs-dental-treatment/">{{img !brand/echs.png|ECHS empanelled clinic}}</a>
+      <a href="/nabh/">{{img !brand/nabh.png|NABH accredited clinic}}</a>
+    </div>
+    <a class="btn header-cta" href="/contact/">Book appointment</a>
+  </div>
+</header>
+<main id="main">
+{{crumbs}}
+{{body}}
+</main>
+<footer class="footer">
+  <div class="wrap accred">
+    <a href="/echs-dental-treatment/">{{img brand/echs.png|ECHS logo}}<span><b>ECHS empanelled</b>Dental treatment for ex-servicemen and dependants</span></a>
+    <a href="/nabh/">{{img brand/nabh.png|NABH accredited logo}}<span><b>NABH accredited</b>Patient safety and quality of care</span></a>
+  </div>
+  <div class="wrap cols">
+    <div>
+      <p class="brand">K.L. Dental</p>
+      <p>Dental clinic of Dr. Saurabh Singhal in Charkhi Dadri, since 2015.</p>
+    </div>
+    <div>
+      <h2>Treatments</h2>
+      <ul>
+        <li><a href="/services/root-canal-treatment/">Root canal treatment</a></li>
+        <li><a href="/services/dental-implants/">Dental implants</a></li>
+        <li><a href="/services/braces/">Braces &amp; alignment</a></li>
+        <li><a href="/services/crowns-bridges/">Crowns &amp; bridges</a></li>
+        <li><a href="/services/dentures/">Dentures</a></li>
+        <li><a href="/services/teeth-cleaning-gum-care/">Teeth cleaning &amp; gum care</a></li>
+        <li><a href="/services/tooth-pain-emergency/">Tooth pain &amp; emergencies</a></li>
+        <li><a href="/echs-dental-treatment/">ECHS dental treatment</a></li>
+        <li><a href="/nabh/">NABH accreditation</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Visit us</h2>
+      <address>Old Anaj Mandi, Near Shiv Mandir<br>Charkhi Dadri, Haryana 127306</address>
+      <p><a href="tel:{{phone}}">{{phone_text}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+      <p><a href="{{map}}">Directions on Google Maps</a></p>
+    </div>
+    <div>
+      <h2>Follow</h2>
+      <ul>
+        <li><a href="/hi/" lang="hi">हिंदी में पढ़ें</a></li>
+        <li><a href="https://www.facebook.com/k.L.DentalCareCharkhiDadri">Facebook</a></li>
+        <li><a href="https://www.instagram.com/k.l.dental/">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="wrap legal">© K.L. Dental. All rights reserved. Designed by <a href="https://www.consumeit.in/">ConsumeIT</a></p>
+</footer>
+<div class="actionbar">
+  <a href="tel:{{phone}}">Call now</a>
+  <a class="wa" href="{{whatsapp}}">WhatsApp</a>
+</div>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
