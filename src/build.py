@@ -27,7 +27,7 @@ NAV = [("/services/", "Treatments"), ("/about-doctor/", "Doctor"), ("/echs-denta
 # url: (source file, short name, title, description)
 PAGES = {
     "/": ("home", "Home",
-          "ECHS & NABH Dental Clinic, Charkhi Dadri, Haryana",
+          "K.L. Dental | ECHS & NABH Clinic in Charkhi Dadri",
           "ECHS empanelled, NABH accredited dental clinic in Charkhi Dadri. Dr. Saurabh Singhal: implants, root canal, braces, crowns. Call 87089 17519."),
     "/about-doctor/": ("about-doctor", "Our Doctor",
           "Dr. Saurabh Singhal, Dentist in Charkhi Dadri",
